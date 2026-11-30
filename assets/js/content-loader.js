@@ -16,6 +16,12 @@ function formatDate(dateStr) {
     return d.toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
 }
 
+// Convert Markdown-style links [text](https://...) into anchor tags
+function renderLinks(text) {
+    return text.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+        '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+
 function stripHtml(html) {
     const tmp = document.createElement('div');
     tmp.innerHTML = html;
@@ -335,7 +341,7 @@ function loadWorkExperience(containerSelector) {
         data.work.experience.forEach(function (exp) {
             var detailsHtml = '';
             if (exp.details && exp.details.length > 0) {
-                detailsHtml = '<ul>' + exp.details.map(function (d) { return '<li>' + d + '</li>'; }).join('') + '</ul>';
+                detailsHtml = '<ul>' + exp.details.map(function (d) { return '<li>' + renderLinks(d) + '</li>'; }).join('') + '</ul>';
             }
 
             var logoHtml = '';

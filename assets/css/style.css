@@ -1111,6 +1111,17 @@ h6 {
     margin-bottom: 0.75rem;
 }
 
+/* Links inside experience details (e.g. Technical Report) */
+.timeline-card li a {
+    color: #0b57d0;
+    font-weight: 600;
+}
+
+.timeline-card li a:hover {
+    color: #0842a0;
+    text-decoration: underline;
+}
+
 .timeline-card-header {
     display: flex;
     justify-content: space-between;
