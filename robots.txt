@@ -32,3 +32,5 @@ Disallow: /
 
 User-agent: Cohere-ai
 Disallow: /
+
+Sitemap: https://arjunwankhede.site/sitemap.xml
