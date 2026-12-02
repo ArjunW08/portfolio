@@ -1,6 +1,6 @@
 {
   "social": {
-    "resume": "https://drive.google.com/file/d/1NHCXuGu7NU9lkW5_NE5aTmCv02yGIG6z/view?usp=sharing",
+    "resume": "https://drive.google.com/file/d/17NUmdBL36RyAC888fjGDmwmWPvGl6AtP/view?usp=sharing",
     "email": "arjunwankhede2905@gmail.com",
     "linkedin": "https://www.linkedin.com/in/wankhedearjun/",
     "github": "https://github.com/ArjunW08",
@@ -20,8 +20,10 @@
         "location": "Bangalore, India",
         "logo": "assets/images/zenteiq-logo-web.svg",
         "details": [
-          "Working on building RAG based solution to create Long-Context data for LLM training.",
-          "Built data pipelines for curating Pre-Training and Mid-Training data for Scientific Foundational Models",
+          "Implemented PII Detection tool across English, French, German, Spanish, Russian, and Korean langauges using custom regex, language based spacy models and presidio library.",
+          "Built Multi-Lingual Tokenizer across English, 10 Indic Languages and 5 European Languages using SentencePiece library and SuperBPE technique",
+          "Engineered RAG based solution to create Long-Context data from arXiv research papers source for LLM training.",
+          "Built data pipelines for curating Pre-Training and Mid-Training data for Scientific Foundational Models. Deployed it in production over GKE cluster",
           "Contributed to data engineering efforts for building 2B and 5B parameter models released under IndiaAI Mission. [Technical Report](https://www.zenteiq.ai/research/publications/#dhir-technical-report)"
         ]
       },
